@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Push-Ups", "level": "Beginner", "muscles": "Chest, shoulders, triceps", "sets": "3 sets of 10", "description": "Keep your body straight and lower your chest to the floor." },
+  { "id": 2, "name": "Squats", "level": "Beginner", "muscles": "Legs, glutes", "sets": "3 sets of 15", "description": "Feet shoulder width apart, sit back and keep your heels down." },
+  { "id": 3, "name": "Plank", "level": "Beginner", "muscles": "Core", "sets": "3 sets of 30 seconds", "description": "Hold a straight line from head to heels and squeeze your abs." },
+  { "id": 4, "name": "Pull-Ups", "level": "Intermediate", "muscles": "Back, biceps", "sets": "3 sets of 5", "description": "Hang from the bar and pull until your chin is over it." },
+  { "id": 5, "name": "Dips", "level": "Intermediate", "muscles": "Chest, triceps", "sets": "3 sets of 8", "description": "Lower yourself on parallel bars until your elbows reach 90 degrees." },
+  { "id": 6, "name": "Handstand", "level": "Advanced", "muscles": "Shoulders, core", "sets": "5 holds of 20 seconds", "description": "Kick up against a wall first, then practice balancing without it." }
+]
